@@ -1,0 +1,1 @@
+{"owner":{"username":"ivan963-gif"},"records":{"MX":[{"target":"feedback-smtp.us-east-1.amazonses.com","priority":10}],"TXT":["v=spf1 include:amazonses.com ~all"]}}
